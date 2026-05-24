@@ -1,0 +1,5 @@
+Tier 1 — Classical ML Results
+==================================================
+Logistic Regression             accuracy=1.0000  macro-F1=1.0000
+Random Forest                   accuracy=1.0000  macro-F1=1.0000
+SVM (RBF)                       accuracy=1.0000  macro-F1=1.0000

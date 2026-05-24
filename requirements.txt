@@ -1,0 +1,9 @@
+matplotlib
+networkx
+numpy
+pandas
+pygsp
+scikit-learn
+scipy
+torch
+torch-geometric

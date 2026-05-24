@@ -1,0 +1,5 @@
+Tier 2 — GNN Results
+==================================================
+GCN              accuracy=0.9852  macro-F1=0.9852
+GraphSAGE        accuracy=1.0000  macro-F1=1.0000
+GAT              accuracy=0.9926  macro-F1=0.9926

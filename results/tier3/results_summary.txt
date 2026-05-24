@@ -1,0 +1,6 @@
+Tier 3 — Advanced GNN Results
+==================================================
+GCN           accuracy=1.0000  macro-F1=1.0000
+GraphSAGE     accuracy=1.0000  macro-F1=1.0000
+GAT           accuracy=1.0000  macro-F1=1.0000
+GIN           accuracy=1.0000  macro-F1=1.0000

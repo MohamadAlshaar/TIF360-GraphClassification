@@ -1,0 +1,36 @@
+Watts-Strogatz hidden-parameter regression
+============================================================
+Graphs: 900
+Nodes per graph: 100
+Task: predict Watts-Strogatz rewiring probability p from topology
+Split: train=630, val=135, test=135
+
+Clean test performance
+------------------------------------------------------------
+Random Forest:     MAE=0.0428  RMSE=0.0612  R2=0.9548
+GCN degree-only:   MAE=0.1590  RMSE=0.2097  R2=0.4685
+GIN rich features: MAE=0.0680  RMSE=0.0958  R2=0.8890
+
+Robustness: MAE after edge removal
+------------------------------------------------------------
+Random Forest
+  edge_removal=0.00  MAE=0.0428
+  edge_removal=0.10  MAE=0.1267
+  edge_removal=0.25  MAE=0.1568
+  edge_removal=0.40  MAE=0.1657
+  edge_removal=0.50  MAE=0.1782
+
+GCN degree-only
+  edge_removal=0.00  MAE=0.1590
+  edge_removal=0.10  MAE=0.1711
+  edge_removal=0.25  MAE=0.2320
+  edge_removal=0.40  MAE=0.2724
+  edge_removal=0.50  MAE=0.3035
+
+GIN rich
+  edge_removal=0.00  MAE=0.0680
+  edge_removal=0.10  MAE=0.1099
+  edge_removal=0.25  MAE=0.1833
+  edge_removal=0.40  MAE=0.1970
+  edge_removal=0.50  MAE=0.2151
+

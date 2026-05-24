@@ -1,0 +1,18 @@
+Unseen-p generalization for Watts-Strogatz parameter prediction
+======================================================================
+Nodes per graph: 100
+WS neighborhood k: 6
+Graphs per p-value: 8
+Task: predict WS rewiring probability p from topology
+Train/val p-ranges: [0.00, 0.30] and [0.70, 1.00]
+Test p-range: (0.30, 0.70), unseen during training
+
+Train graphs: 372
+Validation graphs: 124
+Test graphs: 312
+
+Unseen-p test performance
+----------------------------------------------------------------------
+Random Forest:     MAE=0.2115  RMSE=0.2427  R2=-3.6487
+GCN degree-only:   MAE=0.1869  RMSE=0.2221  R2=-2.8941
+GIN rich features: MAE=0.1304  RMSE=0.1487  R2=-0.7450

@@ -1,0 +1,9 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.ipynb_checkpoints/
+Topic_F.pdf
+TIF360 _ FYM360 Advanced machine learning with neural networks.pdf
