@@ -187,20 +187,4 @@ Task B unseen-`p` generalization:
 - GCN degree-only: `MAE = 0.1627`, `R2 = -2.1433`.
 - GIN rich features: `MAE = 0.2507`, `R2 = -4.9054`.
 
-## Notes For Writing
 
-Do not present the project as only "we classified three graph types". That makes
-the work sound too easy. The stronger framing is:
-
-> We first show that graph-family classification is a solved sanity check on the
-> synthetic data. We then use robustness tests and hidden-parameter prediction to
-> ask whether models learn meaningful structural information beyond class labels.
-
-Also be careful with these claims:
-
-- Do not claim GNNs are always better than classical ML. Random Forest is very
-  strong for hidden-parameter prediction.
-- Do not claim clean classification proves deep learning is necessary. Classical
-  graph statistics already solve Task A.
-- Do not claim unseen-`p` generalization is solved. The negative `R2` values show
-  that this is a limitation.
